@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflex Aim Trainer</title>
+
+    <!-- Kết nối file CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎯 REFLEX AIM TRAINER</h1>
+
+        <p class="subtitle">
+            Train your reflex like a professional FPS player
+        </p>
+
+        <p class="description">
+            Hit as many targets as possible within 30 seconds.
+        </p>
+
+        <div class="stats">
+
+            <div class="stat-card">
+
+                <div class="icon">⏱</div>
+
+                <div class="label">TIME</div>
+
+                <div class="value">
+                    <span id="time">30</span>s
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="icon">⭐</div>
+
+                <div class="label">SCORE</div>
+
+                <div class="value">
+                    <span id="score">0</span>
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="icon">🎯</div>
+
+                <div class="label">HITS</div>
+
+                <div class="value">
+                    <span id="hits">0</span>
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="icon">❌</div>
+
+                <div class="label">MISS</div>
+
+                <div class="value">
+                    <span id="misses">0</span>
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="icon">📈</div>
+
+                <div class="label">ACC</div>
+
+                <div class="value">
+                    <span id="accuracy">0%</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="control-panel">
+
+            <label for="difficulty">Difficulty</label>
+
+            <select id="difficulty">
+
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+
+            </select>
+
+            <button id="startBtn">START</button>
+
+        </div>
+
+        <h2 class="section-title">
+
+            🎯 GAME AREA
+
+        </h2>
+
+        <div id="gameArea">
+            <button id="target">
+                ✚
+            </button>
+        </div>
+
+        <h2 class="section-title">
+
+            🏆 TOP PLAYERS
+
+        </h2>
+        <ul id="leaderboard"></ul>
+
+        <div id="gameOverModal" class="modal">
+
+            <div class="modal-content">
+
+                <h2 class="modal-title">
+
+                    🏁 SESSION COMPLETE
+
+                </h2>
+
+                <p>Điểm của bạn:
+                    <span id="finalScore">0</span>
+                </p>
+
+                <p class="modal-stat">
+
+                    Final Score
+
+                    <br>
+
+                    <strong>
+
+                        <span id="finalScore">0</span>
+
+                    </strong>
+
+                </p>
+
+                <p class="modal-stat">
+
+                    Accuracy
+
+                    <br>
+
+                    <strong>
+
+                        <span id="finalAccuracy">0%</span>
+
+                    </strong>
+
+                </p>
+
+                <input id="playerName" type="text" placeholder="Enter your player name...">
+
+                <button id="saveBtn">
+
+                    💾 SAVE SCORE
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="footer">
+
+        <div class="footer-line"></div>
+
+        <h3>Reflex Aim Trainer v2.0</h3>
+
+        <p>Built with HTML • CSS • JavaScript • Express.js</p>
+
+        <p>Developed by Nguyen Phung Thu Ha</p>
+
+    </footer>
+
+    <!-- Kết nối file JavaScript -->
+    <script src="script.js"></script>
+
+    </div>
+
+</body>
+
+</html>
